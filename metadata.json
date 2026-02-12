@@ -1,0 +1,9 @@
+{
+  "name": "EcoGuide AI Assistant",
+  "description": "An AI-powered sustainability guide with a friendly animated assistant, supporting English and Tamil.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
